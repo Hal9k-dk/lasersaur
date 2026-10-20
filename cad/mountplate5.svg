@@ -2,20 +2,20 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    width="1220mm"
    height="610mm"
    viewBox="0 0 1220 610"
    version="1.1"
    id="svg1783"
-   inkscape:version="0.92.4 5da689c313, 2019-01-14"
-   sodipodi:docname="mountplate6.svg">
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   sodipodi:docname="mountplate5.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
   <defs
      id="defs1777" />
   <sodipodi:namedview
@@ -25,17 +25,20 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.5639883"
-     inkscape:cx="235.81103"
-     inkscape:cy="291.02362"
+     inkscape:zoom="1.3483489"
+     inkscape:cx="38.565686"
+     inkscape:cy="1870.8066"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
-     inkscape:window-width="1600"
-     inkscape:window-height="838"
+     inkscape:window-width="2560"
+     inkscape:window-height="1382"
      inkscape:window-x="0"
      inkscape:window-y="0"
-     inkscape:window-maximized="1" />
+     inkscape:window-maximized="1"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
   <metadata
      id="metadata1780">
     <rdf:RDF>
@@ -44,7 +47,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -86,7 +89,7 @@
        r="2.5999999" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       style="font-style:normal;font-weight:normal;font-size:10.5833px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
        x="-105.79624"
        y="128.82045"
        id="text1499"><tspan
@@ -94,38 +97,42 @@
          id="tspan1497"
          x="-105.79624"
          y="128.82045"
-         style="stroke-width:0.26458332">12V PSU</tspan></text>
+         style="stroke-width:0.264583">12V PSU</tspan></text>
     <g
-       id="g1517"
-       transform="translate(0.79166794)">
-      <circle
-         r="1.6"
-         cy="100"
-         cx="21.6"
-         id="path1511"
-         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.06282085;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <circle
-         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.06282085;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-         id="circle1513"
-         cx="101.6"
-         cy="100"
-         r="1.6" />
-    </g>
-    <g
-       transform="translate(0.79166794,120)"
-       id="g1523">
-      <circle
-         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.06282085;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-         id="circle1519"
-         cx="21.6"
-         cy="100"
-         r="1.6" />
-      <circle
-         r="1.6"
-         cy="100"
-         cx="101.6"
-         id="circle1521"
-         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.06282085;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       id="g1"
+       transform="translate(0,-11.4)">
+      <g
+         id="g1517"
+         transform="translate(0.79166794)">
+        <circle
+           r="1.6"
+           cy="100"
+           cx="21.6"
+           id="path1511"
+           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.0628209;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <circle
+           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.0628209;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="circle1513"
+           cx="101.6"
+           cy="100"
+           r="1.6" />
+      </g>
+      <g
+         transform="translate(0.79166794,120)"
+         id="g1523">
+        <circle
+           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.0628209;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="circle1519"
+           cx="21.6"
+           cy="100"
+           r="1.6" />
+        <circle
+           r="1.6"
+           cy="100"
+           cx="101.6"
+           id="circle1521"
+           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.0628209;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
     </g>
   </g>
 </svg>
