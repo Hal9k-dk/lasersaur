@@ -20,11 +20,11 @@ with BuildPart() as p:
     loft()
     # through hole
     with BuildSketch(p.faces().group_by(Axis.Z)[0][0]):
-        Circle(axle_d/2 + 0.1)
+        Circle(axle_d/2 + 0.2)
     extrude(amount=-th, mode=Mode.SUBTRACT)
     # crush ribs
     with BuildSketch(p.faces().sort_by(Axis.Z)[-1]):
-        with PolarLocations(radius=axle_d/2 + crush_dia/2, count=4):
+        with PolarLocations(radius=axle_d/2 + crush_dia/4 + 0.075, count=4):
             Circle(crush_dia/2)
     extrude(amount=-th)
 
