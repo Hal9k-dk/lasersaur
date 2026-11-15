@@ -1,4 +1,5 @@
 import cadquery as cq
+from ocp_vscode import show
 
 w = 40
 h = 15
@@ -24,12 +25,9 @@ hd = 7
 res = (res
        .workplaneFromTagged("bot")
        .rarray(hd, 1, 5, 1)
-       .circle(1/2)
-       .cutThruAll()
-       .workplaneFromTagged("bot")
-       .transformed(offset=(2*hd, 0, 0))
        .circle(2/2)
        .cutThruAll()
        )
 
-show_object(res)
+show(res)
+res.export("fibermount.step")
