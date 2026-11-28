@@ -1,4 +1,5 @@
 import cadquery as cq
+from ocp_vscode import show
 
 hd = 5.2
 cc = 10.668
@@ -23,4 +24,4 @@ result = (cq.Workplane("XY")
           .edges(">Z and |X")
           .fillet(0.5)
           )
-show_object(result)
+show(result)

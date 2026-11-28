@@ -1,5 +1,8 @@
 #! /usr/bin/env python
 # -*- coding: utf-8 -*-
+
+# Focus spacers of various thicknesses
+
 from __future__ import division
 import os
 import sys

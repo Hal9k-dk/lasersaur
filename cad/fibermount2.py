@@ -23,6 +23,7 @@ block = (cq.Workplane("XY")
 
 res = res - block
 
+# magnet holes
 res = (res
        .workplaneFromTagged("bot")
        .rarray(mcc, 1, 2, 1)

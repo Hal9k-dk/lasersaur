@@ -1,4 +1,5 @@
 import cadquery as cq
+from ocp_vscode import *
 
 w = 80
 h = 55
@@ -67,6 +68,6 @@ cutout2 = (cq.Workplane("XY")
 
 holder = holder - cutout1 - cutout2
 res = res + holder
-show_object(res)
+show(res)
 
 cq.exporters.export(res, 'calibration-tool.stl')

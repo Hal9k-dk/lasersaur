@@ -1,4 +1,5 @@
 import cadquery as cq
+from ocp_vscode import show
 
 depth = 30
 plate_th = 3
@@ -26,4 +27,4 @@ result = (cq.Workplane("XY")
           .edges(">Z")
           .fillet(0.5)
           )
-show_object(result)
+show(result)
