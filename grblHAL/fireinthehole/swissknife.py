@@ -4,6 +4,7 @@ def wait_for_ok(ser, cmd):
     for _ in range(0, 10):
         time.sleep(.1)
         res = ser.readline()
+        print(res.decode('ascii'))
         if b'ok' in res:
             return
     sys.exit(f"No reply to {cmd}")
@@ -38,8 +39,20 @@ def fire(ser):
     send(ser, "G1F1\n")
     send(ser, "M3S200\n")
     #send(ser, "G4P1\n")
-    time.sleep(.5)
+    time.sleep(.1)
     send(ser, "M5S0\n")
+    print('\nDone')
+
+def goto_x(ser, x):
+    print(f"Go to X {x}")
+    while True:
+        time.sleep(.1)
+        ser.write(b'\n')
+        res = ser.readline()
+        if b'ok' in res:
+            break
+    time.sleep(.1)
+    send(ser, f"G0X{x}\n")
     print('\nDone')
 
 def goto_y(ser, y):
@@ -51,7 +64,7 @@ def goto_y(ser, y):
         if b'ok' in res:
             break
     time.sleep(.1)
-    send(ser, f"G0Y{y}\n")
+    send(ser, f"G0Y-{y}\n")
     print('\nDone')
 
 if __name__ == "__main__":
@@ -68,12 +81,19 @@ if __name__ == "__main__":
             print("[b] Y = 200")
             print("[c] Y = 400")
             print("[d] Y = 600")
+            print("[0] X = 0")
+            print("[1] X = 400")
+            print("[2] X = 800")
+            print("[3] X = 1200")
             print("[q] Quit")
             print("> ", end="", flush=True)
             choice = read_key().lower()
             print(choice)
             if choice == "f":
                 fire(ser)
+            elif choice in ("0", "1", "2", "3"):
+                x = (ord(choice) - ord("0")) * 400
+                goto_x(ser, x)
             elif choice in ("a", "b", "c", "d"):
                 y = (ord(choice) - ord("a")) * 200
                 goto_y(ser, y)
